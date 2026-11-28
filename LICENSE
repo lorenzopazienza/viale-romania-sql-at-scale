@@ -19,11 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-This license covers the original work in this repository (queries, scripts,
-documentation, charts and results). It does not cover the Lab 5 course
-materials of the Databases and Big Data course at Luiss (the case database
-dump, the browser game and the lab slides), which are not included here and
-remain the property of their authors.

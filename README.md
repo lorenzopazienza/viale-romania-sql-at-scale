@@ -105,3 +105,7 @@ make charts                                      # redraw docs/img from results/
 ## Limits
 
 One machine, uniform synthetic data, warm cache, one MySQL version. The orders of magnitude and the plans are the point; the exact ratios would change with skewed real data, cold caches or another optimizer. [Methodology](docs/methodology.md) has the details.
+
+## License
+
+The original work in this repository (queries, scripts, documentation, charts, and results) is released under the MIT License (see [`LICENSE`](LICENSE)). It does not cover the Lab 5 course materials of the Databases and Big Data course at Luiss (the case database dump, the browser game, and the lab slides), which are not included here and remain the property of their authors.
