@@ -13,7 +13,7 @@ This repository asks what happens to the same queries when the campus is real-si
 **Lorenzo Pazienza**
 lorenzo.pazienza@gmail.com
 
-Visiting student, Stanford University
+Stanford Summer Session 2026
 
 BSc in Management and Artificial Intelligence, Luiss Guido Carli
 
